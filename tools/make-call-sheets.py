@@ -3,7 +3,7 @@
 Run: python3 tools/make-call-sheets.py && node tools/make-call-sheets-pdf.cjs"""
 import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ME = 'Ayodeji Augustine'
+ME = 'Deji Augustine'
 PHONE = '086 073 6836'
 SITE = 'bookdirectconnemara.vercel.app'
 
@@ -177,7 +177,7 @@ s0 = head('Follow-ups: week of 24 November').replace('</head>', '<style>body{fon
 </table></div>
 </div><div>
 <div class="box blue"><h2>3. Ring again (try a different time)</h2>
-<p style="margin:0 0 4px">Rang in the morning? Try <b>2–4pm</b> this time, or the other way round. Say: <span class="say">"Hi, it's Ayodeji, a local web developer. I tried you on Tuesday…"</span> then Sheet 1.</p>
+<p style="margin:0 0 4px">Rang in the morning? Try <b>2–4pm</b> this time, or the other way round. Say: <span class="say">"Hi, it's Deji, a local web developer. I tried you on Tuesday…"</span> then Sheet 1.</p>
 <table class="fl">
 <tr><td><span class="tick"></span></td><td><b>Teach na Mara</b> <span class="smp ok">✓ SAMPLE READY</span><br><small>No answer 24 Nov · voicemail 25 Nov. One more try Fri: "I left you a message on Wednesday…"</small></td><td class="n2">091 553 047</td></tr>
 <tr><td><span class="tick"></span></td><td><b>Ardmor Country House</b> <span class="smp ok">✓ SAMPLE READY</span> (Irish)<br><small>No answer twice. Last try in the afternoon, or call in when you're in Spiddal.</small></td><td class="n2">091 553 145</td></tr>
@@ -207,7 +207,7 @@ s1 = head('Sheet 1 (front): On the phone').replace('</head>', '<style>body{font-
 <li>Only send a link or email <b>after they say yes</b> to it.</li></ul></div>
 
 <div class="box"><h2>Say this, in this order</h2>
-<div class="step"><span class="n">1</span><p><span class="t">Hello</span><br><span class="say">"Hi, is that [business]? My name is Ayodeji. I'm a web developer based locally. Have you got two minutes?"</span><br>Gaeltacht: start with <span class="say">"Dia duit!"</span> and mention the website comes in Irish and English.</p></div>
+<div class="step"><span class="n">1</span><p><span class="t">Hello</span><br><span class="say">"Hi, is that [business]? My name is Deji. I'm a web developer based locally. Have you got two minutes?"</span><br>Gaeltacht: start with <span class="say">"Dia duit!"</span> and mention the website comes in Irish and English.</p></div>
 <div class="step"><span class="n">2</span><p><span class="t">Why you're calling</span><br>Read their line from Sheet 2 or 3, then ask: <span class="say">"Do most of your guests book through Booking.com?"</span><br><b>Yes:</b> <span class="say">"Booking.com takes about 15% of every booking. You're allowed to offer a better price on your own website now."</span><br><b>No:</b> <span class="say">"Your own website lets guests find you on Google and pay a deposit by card. No cash-only hassle, fewer no-shows."</span></p></div>
 <div class="step"><span class="n">3</span><p><span class="t">The ask</span><br><b style="color:#1f6b3e">✓ Sample ready:</b> <span class="say">"I've already made you a free sample website. No cost, no catch. Can I send you the link on WhatsApp, and call in for five minutes to show you?"</span><br><b style="color:#8a4b00">No sample yet:</b> <span class="say">"Could I make you a free sample website? No cost, no catch. I'll have it ready in two days and call in for five minutes to show you."</span></p></div>
 <div class="step"><span class="n">4</span><p><span class="t">Book a time</span><br><span class="say">"What day suits you, and what time?"</span> Write it down before you hang up.</p></div>
@@ -219,7 +219,7 @@ s1 = head('Sheet 1 (front): On the phone').replace('</head>', '<style>body{font-
 
 
 <div class="box"><h2>Voicemail (only on 091/095/099 numbers)</h2>
-<p style="margin:0" class="say">"Hi, this is Ayodeji, a local web developer. I make websites for B&Bs where guests book you directly, and I'd love to show you a free sample. I'll try you again on [day], or ring me on {PHONE}. Thanks!"</p></div>
+<p style="margin:0" class="say">"Hi, this is Deji, a local web developer. I make websites for B&Bs where guests book you directly, and I'd love to show you a free sample. I'll try you again on [day], or ring me on {PHONE}. Thanks!"</p></div>
 </div>
 
 <div>
