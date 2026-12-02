@@ -291,7 +291,7 @@ export function renderStudioPrivacy(s) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy · ${esc(s.studioName)}</title><link rel="stylesheet" href="assets/studio.css"></head>
 <body><main class="sec"><div class="wrap narrow legal"><p><a href="./">← ${esc(s.studioName)}</a></p>
 <h1>Privacy notice</h1>
-<p>${esc(s.studioName)} is run by ${esc(s.ownerName)}, a sole trader in ${esc(s.baseArea)}. This notice explains how I handle personal data.</p>
+<p>${esc(s.studioName)} is run by ${esc(s.legalName && s.legalName !== s.ownerName ? `${s.legalName} (known as ${s.ownerName.split(' ')[0]})` : s.ownerName)}, a sole trader in ${esc(s.baseArea)}. This notice explains how I handle personal data.</p>
 <h2>What I collect</h2><p>If you contact me, I receive what you send: your name, business, contact details and message. I use it only to reply and, if we work together, to deliver and invoice the work (GDPR Art. 6(1)(b)).</p>
 <h2>How long I keep it</h2><p>Messages that don’t lead to work are deleted within 12 months. Client records and invoices are kept for 6 years, as Revenue requires.</p>
 <h2>Marketing</h2><p>I don’t send marketing emails without your consent, and I don’t make marketing calls to mobile numbers without your agreement. If you ask me not to contact you again, I won’t.</p>

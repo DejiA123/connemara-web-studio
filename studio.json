@@ -2,6 +2,8 @@
   "_README": "YOUR details. Edit the values marked TODO, then run: node build.mjs",
   "studioName": "Book Direct Connemara",
   "ownerName": "Deji Augustine",
+  "legalName": "Ayodeji Augustine",
+  "_legalName_help": "Full legal name, used on the privacy notice. ownerName is what people call you.",
   "phone": "086 073 6836",
   "phoneIntl": "353860736836",
   "email": "dejiaugustine@gmail.com",
