@@ -1,7 +1,7 @@
 {
   "_help": "Copied by new-sample.mjs. Anything starting with TODO is left blank on the site until you fill it in. Keys starting with _ are notes and are ignored.",
   "sample": true,
-  "draft": false,
+  "draft": true,
   "type": "bnb",
   "theme": "atlantic",
   "_themes": "atlantic | heather | bog | stone | turf",
@@ -235,7 +235,7 @@
     }
   ],
   "slug": "radharc-arainn-bnb",
-  "_status": "PUBLISHED sample. Radharc Árainn ACCEPTED a sample (25 Nov 2026), visit to be arranged. Host Geraldine (from reviews: confirm). Room photos are labelled EXAMPLES. Confirm rooms, prices, and pick 2–3 favourite reviews with her.",
+  "_status": "UNPUBLISHED 3 Dec 2026: Geraldine is happy with Booking.com; not interested.",
   "_photos_note": "Placeholder landscape. Replace with the owner's own photos (with permission) before showing.",
   "stats": [
     {

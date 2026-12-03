@@ -55,3 +55,9 @@ Visits (Lig do Scíth, Seaview Lodge, Teach an tSailín, Hollybanks, Portarra Lo
 | Letterfrack Lodge | 26 Nov: spoke to staff, call back for the management | Ring Fri 27 Nov, morning |
 | Park Lodge Hotel | 26 Nov: no response | Try again |
 | Tigh Ruairí | 26 Nov: no answer, voicemail left | Try once more |
+
+## Thursday 3 December 2026
+
+| Business | Result | Next step |
+|---|---|---|
+| Radharc Árainn | Geraldine is happy with Booking.com. Not interested | Sample taken offline. Removed from lists |

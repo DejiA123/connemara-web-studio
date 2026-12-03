@@ -81,7 +81,7 @@ STATUS = {
   # name: (kind, text)   kind: done | again | wait | hot | cb
   'Teach na Mara': ('again', '24 Nov: no answer · 25 Nov: voicemail left. One more try'),
   'Ardmor Country House': ('again', '24 + 25 Nov: no answer. Last try, or visit'),
-  'Radharc Árainn (Aran View)': ('hot', 'Will arrange a visit next week (week of 30 Nov)'),
+  'Radharc Árainn (Aran View)': ('done', '3 Dec: happy with Booking.com. Sample taken offline'),
   'Briseadh na Carraige': ('again', '24 Nov: voicemail left. Ring again Thu 26 Nov'),
   'Rockfield House': ('done', '24 Nov: no longer in business'),
   'Villa De Porres': ('wait', '24 Nov: will ring back if her husband agrees'),
@@ -148,13 +148,8 @@ VISITS = """<div class="box"><h2>Visit in person (mobile numbers: never ring)</h
 
 # ---------------------------------------------------------------- Follow-ups (front page)
 s0 = head('Follow-ups: week of 24 November').replace('</head>', '<style>body{font-size:9.6pt}.box{margin-bottom:9px}.fl td{padding:5px 4px}.fl td.n2{white-space:nowrap;font-weight:700}</style></head>') + f"""
-<div class="goal"><b>Start here.</b> Do these in order, then carry on with the new calls on Sheet 3. &nbsp;So far: 30+ calls · <b>3 hot leads</b> · 3 call-backs.</div>
+<div class="goal"><b>Start here.</b> Do these in order, then carry on with the new calls on Sheet 3. &nbsp;So far: 30+ calls · <b>2 hot leads</b> · 3 call-backs.</div>
 <div class="cols"><div>
-<div class="box" style="border:2px solid #2e8b57;background:#f3faf5"><h2 style="color:#1f6b3e">Hot lead: Radharc Árainn (Geraldine)</h2>
-<p style="margin:0 0 4px">She'll arrange a time <b>next week</b>. No date by <b>Tue 1 Dec</b>? One friendly nudge. Agreed: ____________ <span class="url">…/sites/radharc-arainn-bnb</span></p>
-<ul><li><b>Lead with card payments:</b> <span class="say">"Guests pay a deposit by card when they book. No more cash-only complaints, and fewer no-shows."</span></li>
-<li>Her sample → calculator with her numbers → the offer (or <b>€39 a month</b> if price worries her) → <span class="say">"Will I put you down as one of my first three?"</span></li></ul></div>
-
 <div class="box" style="border:2px solid #2e8b57;background:#f3faf5"><h2 style="color:#1f6b3e">Hot lead: Clifden Farmhouse B&B (Mary) · landline 095 21263 · mobile: WhatsApp</h2>
 <p style="margin:0 0 4px"><b>26 Nov:</b> rang Mary, got her <b>mobile</b>, sent her sample on <b>WhatsApp</b>. <span class="url">…/sites/clifden-farmhouse</span> · one-page call sheet: <b>mary-call-sheet.pdf</b></p>
 <ul><li><b>Follow up in 1–2 days</b> (WhatsApp): ask what she thought, then ring to talk it through.</li>
